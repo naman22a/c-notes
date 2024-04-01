@@ -1,5 +1,7 @@
 # Loops
 
+**`NOTE: the no curly brackets rule for one line code block also applies to loops`**
+
 ## Simple Loops
 
 > C language provides three iterative/repetitive (aka simple or normal) loops:
