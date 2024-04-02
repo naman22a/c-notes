@@ -119,6 +119,50 @@ for (int i = 0; i < 100; i++)
 }
 ```
 
+Alternatively
+
+```c
+#include <stdio.h>
+
+#define MAX_SIZE 100
+
+int main()
+{
+    int n;
+
+    printf("Enter the size of the array: ");
+    scanf("%d", &n);
+
+    // Check if the input size is within the limits
+    if (n <= 0 || n > MAX_SIZE)
+    {
+        printf("Invalid size!\n");
+        return 1; // Exit the program with an error
+    }
+
+    // Declare a variable length array with size 'n'
+    int arr[MAX_SIZE];
+
+    // Input elements from the user
+    printf("Enter %d elements:\n", n);
+    for (int i = 0; i < n; i++)
+    {
+        printf("Element %d: ", i + 1);
+        scanf("%d", &arr[i]);
+    }
+
+    // Displaying the elements of the array
+    printf("\nElements of the array are:\n");
+    for (int i = 0; i < n; i++)
+    {
+        printf("%d ", arr[i]);
+    }
+    printf("\n");
+
+    return 0;
+}
+```
+
 ## 2D Arrays and Multi Dimensional Arrays
 
 > The two dimensional array in C language is represented in the form of rows and columns, also known as matrix. It is also known as array of arrays or list of arrays. The two dimensional, three dimensional or other dimensional arrays are also known as multidimensional arrays.
