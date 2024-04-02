@@ -1,3 +1,8 @@
 {
-    "terminal.integrated.defaultProfile.windows": "Command Prompt"
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "files.associations": {
+        ".env.devlopment": "properties",
+        ".env.example": "properties",
+        "stdio.h": "c"
+    }
 }
