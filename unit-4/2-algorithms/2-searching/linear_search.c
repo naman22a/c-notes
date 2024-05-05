@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int binary_search(int arr[], int n, int target)
+int linear_search(int arr[], int n, int target)
 {
     for (int i = 0; i < n; i++)
     {
@@ -17,7 +17,7 @@ int main()
 
     int target = 45;
 
-    printf("Element found at index: %d\n", binary_search(arr, size, target));
+    printf("Element found at index: %d\n", linear_search(arr, size, target));
 
     return 0;
 }
