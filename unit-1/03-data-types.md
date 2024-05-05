@@ -47,3 +47,5 @@ There are 4 types of data types in C language.
 -   float => %f, %g
 -   double => %lf
 -   long double => %Lf
+-   octal => %o
+-   hexadecimal => %x
