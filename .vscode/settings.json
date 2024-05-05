@@ -3,6 +3,8 @@
     "files.associations": {
         ".env.devlopment": "properties",
         ".env.example": "properties",
-        "stdio.h": "c"
+        "stdio.h": "c",
+        "corecrt_stdio_config.h": "c",
+        "stdlib.h": "c"
     }
 }
