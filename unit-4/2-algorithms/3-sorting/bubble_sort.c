@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <stdbool.h>
 
 void printArray(int arr[], int n);
 
@@ -8,9 +9,11 @@ void bubble_sort(int arr[], int n)
     // from (n-1) to 1 : (n-1), (n-2), (n-3), ..... 1
     for (int i = n - 1; i >= 1; i--)
     {
+        bool didSwap = false;
         // go till i -1 to avoid range out of bound of array
         for (int j = 0; j <= i - 1; j++)
         {
+
             // if not correct order
             if (arr[j] > arr[j + 1])
             {
@@ -18,7 +21,15 @@ void bubble_sort(int arr[], int n)
                 int temp = arr[j];
                 arr[j] = arr[j + 1];
                 arr[j + 1] = temp;
+                didSwap = true;
             }
+        }
+
+        // array already sorted
+        // no need to run n-1 passes
+        if (didSwap == false)
+        {
+            break;
         }
 
         // print the nth pass of the array
