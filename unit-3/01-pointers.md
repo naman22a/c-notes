@@ -286,6 +286,24 @@ void main(){
    program, we have removed address operator ‘&’ in assignment. We have also changed
    function call by removing \*, the program still works.
 
+```c
+#include<stdio.h>
+
+void func(int a){
+    printf("%d\n", a);
+}
+
+int main(){
+    void (*func_ptr)(int) = &func;
+    // or
+    void (*func_ptr)(int) = &func;
+
+    (*func_ptr)(50);
+    // or
+    func_ptr(50);
+}
+```
+
 ## Pointer and string
 
 **`NOTE: same as Arrays and Pointer`**
