@@ -73,7 +73,7 @@ fclose(fptr);
 
 ## Formatted File I/O Functions
 
-### 1. Use fprint
+### 1. Use fprintf
 
 ```c
 const char FILE_NAME[] = "file.txt";
@@ -119,7 +119,7 @@ printf("Number: %d", n);
 fclose(fptr);
 ```
 
-## Formatted File I/O Functions
+## Unformatted File I/O Functions
 
 ### 1. fputc
 
