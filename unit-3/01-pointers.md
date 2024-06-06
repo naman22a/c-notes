@@ -296,7 +296,7 @@ void func(int a){
 int main(){
     void (*func_ptr)(int) = &func;
     // or
-    void (*func_ptr)(int) = &func;
+    void (*func_ptr)(int) = func;
 
     (*func_ptr)(50);
     // or
