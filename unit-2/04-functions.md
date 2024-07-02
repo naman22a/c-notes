@@ -228,7 +228,26 @@ static int x = 2;
 -   An extern variable is also called as a global variable
 
 ```c
-extern int x = 2;
+#include <stdio.h>
+
+int x = 50;
+
+int main()
+{
+
+    int x = 10;
+
+    printf("%d\n", x); // 10
+
+    {
+        extern int x;
+        printf("%d\n", x); // 50
+    }
+
+    printf("%d\n", x); // 10
+
+    return 0;
+}
 ```
 
 **`NOTE: see below`**
